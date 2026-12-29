@@ -128,7 +128,7 @@ comments: false
 <div class="project-list">
   <div class="project-item">
     <h3 class="project-title">Heimdall: Only the Safe Shall Pass</h3>
-    <p class="project-meta">Bachelor Thesis · Danfoss · 2026</p>
+    <p class="project-meta">Bachelor Thesis · Danfoss · 2026 · Equal contribution with <a href="https://phomarkon.github.io/">Mark Konrad</a></p>
     <div class="project-links">
       <a href="https://phomarkon.github.io/heimdall-page/">Project page</a>
       <a href="https://github.com/phomarkon/heimdall-src">Code</a>
