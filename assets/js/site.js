@@ -21,11 +21,12 @@ document.querySelectorAll('.paper-item[data-href]').forEach((item) => {
   };
 
   item.addEventListener('click', (event) => {
-    if (event.target.closest('a, button')) return;
+    if (event.target.closest('a, button, .abstract-content')) return;
     openPaper();
   });
 
   item.addEventListener('keydown', (event) => {
+    if (event.target !== item) return;
     if (event.key !== 'Enter' && event.key !== ' ') return;
     event.preventDefault();
     openPaper();

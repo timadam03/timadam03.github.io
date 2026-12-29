@@ -7,12 +7,17 @@ comments: false
 ---
 
 <div class="home-layout">
-<aside class="profile-sidebar">
-  <div class="profile-image">
-    <img src="/images/profile.png" alt="Tim Lukas Adam" />
+<main class="home-main" markdown="1">
+<header class="profile-section">
+  <div class="profile-header">
+    <div class="profile-image">
+      <img src="/images/profile.png" alt="Tim Lukas Adam" />
+    </div>
+    <div class="profile-copy">
+      <h1 class="profile-name">Tim Lukas Adam</h1>
+      <p class="profile-role">MSc student in Autonomous Systems at DTU.</p>
+    </div>
   </div>
-  <h2 class="sidebar-name">Tim Lukas Adam</h2>
-  <p class="sidebar-role">MSc student in Autonomous Systems at DTU.</p>
   <div class="profile-details">
     <p><i class="fas fa-location-dot"></i> Copenhagen / Hamburg</p>
     <p><i class="fas fa-building-columns"></i> Technical University of Denmark</p>
@@ -21,14 +26,7 @@ comments: false
     <p><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/tim-lukas-adam-3116633b0/">LinkedIn</a></p>
     <p><i class="fas fa-file-pdf"></i> <a href="/files/tim-lukas-adam-cv.pdf">CV</a></p>
   </div>
-</aside>
-
-<main class="home-main" markdown="1">
-<header class="profile-section">
-  <div class="profile-copy">
-    <h1 class="profile-name">Tim Lukas Adam</h1>
-    <p class="profile-lede">I recently completed a BSc in Software Engineering at the <a href="https://www.sdu.dk/en/">University of Southern Denmark (SDU)</a> after an exchange semester at the <a href="https://hkust.edu.hk/">Hong Kong University of Science and Technology (HKUST)</a>, and am now pursuing an MSc in Autonomous Systems at the <a href="https://www.dtu.dk/english/">Technical University of Denmark (DTU)</a>. I currently work as a research collaborator with the <a href="https://aiml-sdu.github.io/">Applied and Interpretable Machine Learning Research Group</a>. My work so far has centered on language models, agentic systems, and applied AI.</p>
-  </div>
+  <p class="profile-lede">I recently completed a BSc in Software Engineering at the <a href="https://www.sdu.dk/en/">University of Southern Denmark (SDU)</a> after an exchange semester at the <a href="https://hkust.edu.hk/">Hong Kong University of Science and Technology (HKUST)</a>, and am now pursuing an MSc in Autonomous Systems at the <a href="https://www.dtu.dk/english/">Technical University of Denmark (DTU)</a>. I currently work as a research collaborator with the <a href="https://aiml-sdu.github.io/">Applied and Interpretable Machine Learning Research Group</a>. My work so far has centered on language models, agentic systems, and applied AI.</p>
 </header>
 
 ## Current Focus
@@ -124,13 +122,6 @@ comments: false
   </div>
 
 </div>
-
-<style>
-  .paper-item::before,
-  .project-item::before {
-    content: none;
-  }
-</style>
 
 ## Selected Projects
 
