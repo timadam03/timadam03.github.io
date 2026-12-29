@@ -189,6 +189,22 @@ a:hover { color: var(--black); text-decoration-color: var(--black); }
   line-height: 1.5;
 }
 
+.profile-role__line { display: block; }
+.profile-role__line + .profile-role__line { margin-top: 4px; }
+.profile-role__org { white-space: nowrap; }
+
+.profile-logo {
+  display: inline-block;
+  width: auto;
+  margin-left: 8px;
+  vertical-align: middle;
+  position: relative;
+  top: -0.08em;
+}
+
+.profile-logo--dtu { height: 20px; }
+.profile-logo--hekla { height: 16px; }
+
 .profile-details {
   display: flex;
   flex-wrap: wrap;

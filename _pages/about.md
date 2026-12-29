@@ -15,7 +15,7 @@ comments: false
     </div>
     <div class="profile-copy">
       <h1 class="profile-name">Tim Lukas Adam</h1>
-      <p class="profile-role">MSc student in Autonomous Systems at DTU and ML engineer at <a href="https://hekla.cc">Hekla</a>.</p>
+      <p class="profile-role"><span class="profile-role__line">MSc student in Autonomous Systems at <span class="profile-role__org">DTU<img class="profile-logo profile-logo--dtu" src="/images/logos/dtu.png" alt="" /></span></span> <span class="profile-role__line">ML engineer at <a class="profile-role__org" href="https://hekla.cc">Hekla<img class="profile-logo profile-logo--hekla" src="/images/logos/hekla.svg" alt="" /></a></span></p>
     </div>
   </div>
   <div class="profile-details">
@@ -23,7 +23,7 @@ comments: false
     <p><i class="fas fa-building-columns"></i> Technical University of Denmark</p>
     <p><i class="fas fa-envelope"></i> <a href="mailto:timlukas.adam@gmail.com">Email</a></p>
     <p><i class="fab fa-github"></i> <a href="https://github.com/timadam03">GitHub</a></p>
-    <p><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/tim-lukas-adam-3116633b0/">LinkedIn</a></p>
+    <p><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/tim-lukas-adam/">LinkedIn</a></p>
     <p><i class="fas fa-file-pdf"></i> <a href="/files/tim-lukas-adam-cv.pdf">CV</a></p>
   </div>
   <p class="profile-lede">I recently completed a BSc in Software Engineering at the <a href="https://www.sdu.dk/en/">University of Southern Denmark (SDU)</a> after an exchange semester at the <a href="https://hkust.edu.hk/">Hong Kong University of Science and Technology (HKUST)</a>, and am now pursuing an MSc in Autonomous Systems at the <a href="https://www.dtu.dk/english/">Technical University of Denmark (DTU)</a>. I currently work as an ML engineer at <a href="https://hekla.cc">Hekla</a> and as a research collaborator with the <a href="https://aiml-sdu.github.io/">Applied and Interpretable Machine Learning Research Group</a>. My work so far has centered on language models, agentic systems, and applied AI.</p>
