@@ -21,10 +21,10 @@
 - Keep asset additions tied to live pages: profile/favicon files, public PDFs in `files/`, and CAKE research assets under `files/research/cake/` and `images/research/cake/`.
 
 ## Visual Direction
-- Clean, smooth, simple, and elegant single-column layout.
-- Use only black, neutral gray, and white: `#0a0a0a`, `#171717`, `#404040`, `#6b6b6b`, `#f5f5f5`, `#ffffff`. No colored accents.
+- Clean, simple, and elegant single-column layout with a restrained editorial, slightly retro feel.
+- Use only black, neutral gray, and white: `#0a0a0a`, `#171717`, `#404040`, `#666666`, `#cfcfcf`, `#ffffff`. No colored accents.
 - Use one typeface, `Geist`, for headings and body text.
-- Use generous spacing, soft gray surfaces with rounded corners, pill-shaped links and buttons, and gentle transitions.
+- Use generous spacing, square or 2px corners, hairline rules, outlined buttons, small letter-spaced uppercase labels, and gentle transitions. Avoid pills, large radii, and soft gray fills.
 - Avoid reintroducing colored accents or generic academic template styling.
 
 ## Existing Instructions
