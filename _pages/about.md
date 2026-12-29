@@ -25,8 +25,9 @@ comments: false
     <p><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/tim-lukas-adam/">LinkedIn</a></p>
     <p><i class="fas fa-file-pdf"></i> <a href="/files/tim-lukas-adam-cv.pdf">CV</a></p>
   </div>
-  <p class="profile-lede">I am currently doing my Master's in Autonomous Systems at the <a href="https://www.dtu.dk/english/">Technical University of Denmark (DTU)</a>, after completing a BSc in Software Engineering at the <a href="https://www.sdu.dk/en/">University of Southern Denmark (SDU)</a>, including an exchange semester at the <a href="https://hkust.edu.hk/">Hong Kong University of Science and Technology (HKUST)</a>. I also work as a ML engineer at <a href="https://hekla.cc">Hekla</a>, where I build agentic systems and design and deploy LLM-based systems for different applications. In parallel, I do research with the <a href="https://aiml-sdu.github.io/">Applied and Interpretable Machine Learning Research Group</a>.</p>
-  <p class="profile-lede">My most current work centers on running language models close to where they are used. I am interested in small models, tight memory budgets, and the question of when a model is reliable enough for a real task. A lot of that comes down to memory: what an agent keeps from earlier steps, what it can afford to forget, and how to use a limited context well, since every extra token and cached step adds cost. Evaluation is central to that, both in my research on LLMs and in the systems I build at <a href="https://hekla.cc">Hekla</a>, where I want to understand how these systems behave once memory becomes a constraint. Looking ahead, I am curious about reinforcement learning and embodied AI, and I remain interested in computer vision. More broadly, I enjoy experimenting with applied AI, and turning research ideas into real applications and actual deployable systems.</p>
+  <p class="profile-lede">Before starting my Master's at DTU, I completed a BSc in Software Engineering at the <a href="https://www.sdu.dk/en/">University of Southern Denmark (SDU)</a>, including an exchange semester at the <a href="https://hkust.edu.hk/">Hong Kong University of Science and Technology (HKUST)</a>. Alongside my studies, I build and deploy LLM agents at Hekla and do research with the <a href="https://aiml-sdu.github.io/">Applied and Interpretable Machine Learning group</a> at SDU.</p>
+  <p class="profile-lede">Most of my current work is about running language models close to where they are used. That means small models, tight memory budgets, and knowing when a model is reliable enough for a real task. Much of it comes down to memory: what an agent keeps from earlier steps, what it can afford to forget, and how to use a limited context well, since every extra token and cached step adds cost. I approach this through evaluation, both in my research and in the agents I build at Hekla, to understand how these systems behave once memory becomes a constraint.</p>
+  <p class="profile-lede">Through my Master's, I am also building up reinforcement learning and computer vision, and I am curious where they meet language models in embodied AI.</p>
 </header>
 
 ## Publications
@@ -96,8 +97,8 @@ comments: false
     </div>
   </div>
 
-  <div class="paper-item" data-href="https://arxiv.org/pdf/2605.10601" role="link" tabindex="0">
-    <a class="paper-card-hitbox" href="https://arxiv.org/pdf/2605.10601" aria-label="Open The Open-Box Fallacy paper PDF"></a>
+  <div class="paper-item" data-href="https://arxiv.org/abs/2605.10601" role="link" tabindex="0">
+    <a class="paper-card-hitbox" href="https://arxiv.org/abs/2605.10601" aria-label="Open The Open-Box Fallacy on arXiv"></a>
     <h3 class="paper-title">The Open-Box Fallacy: Why AI Deployment Needs a Calibrated Verification Regime</h3>
     <div class="paper-meta-line">
       <span class="paper-authors">Phongsakon Mark Konrad, <strong>Tim Lukas Adam</strong>, Ane Cathrine Holst Merrild, Riccardo Terrenzi, Rebecca De Rosa, Toygar Tanyel, Serkan Ayvaz</span>
@@ -125,21 +126,22 @@ comments: false
   <div class="project-item">
     <h3 class="project-title">Heimdall: Only the Safe Shall Pass</h3>
     <p class="project-meta">Bachelor Thesis · Danfoss · 2026 · Equal contribution with <a href="https://phomarkon.github.io/">Mark Konrad</a></p>
+    <p class="project-meta"><strong>Best bachelor thesis, SDU Software Engineering · Nominated for Best TEK Bachelor Thesis 2026</strong></p>
     <div class="project-links">
       <a href="https://phomarkon.github.io/heimdall-page/">Project page</a>
       <a href="https://github.com/phomarkon/heimdall-src">Code</a>
     </div>
-    <p class="project-desc">A conformal verifier between autonomous bidders and the Nordic electricity balancing market. Co-developed as an end-to-end system combining probabilistic forecasting, conformal prediction, and LLM-based bidding agents to make market bids safer and auditable. <strong>Awarded best bachelor thesis in the SDU Software Engineering programme and nominated for Best TEK Bachelor Thesis 2026.</strong></p>
-  </div>
-  <div class="project-item">
-    <h3 class="project-title">Automated Tag and Summary Generation for Audio/Video Content</h3>
-    <p class="project-meta">SpeedAdmin · Spring 2025</p>
-    <p class="project-desc">SummaRay, a tool built with SpeedAdmin that helps music schools organize their lesson recordings. It automatically transcribes, summarizes, and tags audio and video using AI models that run locally, so teachers can quickly find and reuse their content.</p>
+    <p class="project-desc">A conformal verifier between autonomous bidders and the Nordic electricity balancing market. The end-to-end system combines probabilistic forecasting, conformal prediction, and LLM-based bidding agents to make market bids safer and auditable.</p>
   </div>
   <div class="project-item">
     <h3 class="project-title">Data Analysis for Transportation Systems</h3>
     <p class="project-meta">HKUST · Fall 2025</p>
-    <p class="project-desc">Studied how transfer times between buses, trains, and ferries vary across Sydney's public transport network. Combined queueing models and machine learning on 54 million smart-card trips to explain when and where passengers wait longest.</p>
+    <p class="project-desc">An analysis of how transfer times between buses, trains, and ferries vary across Sydney's public transport network, combining queueing models and machine learning on 54 million smart-card trips to explain when and where passengers wait longest.</p>
+  </div>
+  <div class="project-item">
+    <h3 class="project-title">SummaRay: Automated Tagging and Summaries for Lesson Recordings</h3>
+    <p class="project-meta">SpeedAdmin · Spring 2025</p>
+    <p class="project-desc">A tool built with SpeedAdmin that helps music schools organize their lesson recordings. It transcribes, summarizes, and tags audio and video with locally run AI models, so teachers can quickly find and reuse their content.</p>
   </div>
 </div>
 
