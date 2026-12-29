@@ -31,7 +31,7 @@ comments: false
 
 ## Current Focus
 
-<p class="focus-copy">My background in software engineering and applied AI is expanding toward autonomous systems that can perceive, decide, and act in dynamic environments. I am particularly interested in the evaluation of AI systems and in local AI, where models run on privately controlled hardware. I also remain interested in computer vision and machine perception, reinforcement learning, and embodied AI. More broadly, I am drawn to applied AI that connects research with real-world applications, and I look forward to exploring how these ideas can extend into autonomous and embodied systems. At DTU, my coursework currently centers on computer vision, machine perception, and deep learning.</p>
+<p class="focus-copy">Building on my background in software engineering and applied AI, my focus is on LLM-based systems and how to make them useful in practice. I am particularly interested in the evaluation of these systems and in local AI, especially running small language models on constrained hardware with limited memory. I am also curious about reinforcement learning and embodied AI, and I keep an interest in computer vision. More broadly, I am drawn to applied AI that connects research with real-world applications, and I look forward to exploring how capable and dependable LLM-based systems can be within tight resource limits.</p>
 
 ## Publications
 
