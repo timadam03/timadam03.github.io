@@ -15,7 +15,7 @@ comments: false
     </div>
     <div class="profile-copy">
       <h1 class="profile-name">Tim Lukas Adam</h1>
-      <p class="profile-role">MSc student in Autonomous Systems at DTU.</p>
+      <p class="profile-role">MSc student in Autonomous Systems at DTU and ML engineer at <a href="https://hekla.cc">Hekla</a>.</p>
     </div>
   </div>
   <div class="profile-details">
@@ -26,12 +26,12 @@ comments: false
     <p><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/tim-lukas-adam-3116633b0/">LinkedIn</a></p>
     <p><i class="fas fa-file-pdf"></i> <a href="/files/tim-lukas-adam-cv.pdf">CV</a></p>
   </div>
-  <p class="profile-lede">I recently completed a BSc in Software Engineering at the <a href="https://www.sdu.dk/en/">University of Southern Denmark (SDU)</a> after an exchange semester at the <a href="https://hkust.edu.hk/">Hong Kong University of Science and Technology (HKUST)</a>, and am now pursuing an MSc in Autonomous Systems at the <a href="https://www.dtu.dk/english/">Technical University of Denmark (DTU)</a>. I currently work as a research collaborator with the <a href="https://aiml-sdu.github.io/">Applied and Interpretable Machine Learning Research Group</a>. My work so far has centered on language models, agentic systems, and applied AI.</p>
+  <p class="profile-lede">I recently completed a BSc in Software Engineering at the <a href="https://www.sdu.dk/en/">University of Southern Denmark (SDU)</a> after an exchange semester at the <a href="https://hkust.edu.hk/">Hong Kong University of Science and Technology (HKUST)</a>, and am now pursuing an MSc in Autonomous Systems at the <a href="https://www.dtu.dk/english/">Technical University of Denmark (DTU)</a>. I currently work as an ML engineer at <a href="https://hekla.cc">Hekla</a> and as a research collaborator with the <a href="https://aiml-sdu.github.io/">Applied and Interpretable Machine Learning Research Group</a>. My work so far has centered on language models, agentic systems, and applied AI.</p>
 </header>
 
 ## Current Focus
 
-<p class="focus-copy">My background in software engineering and applied AI is expanding toward autonomous systems that can perceive, decide, and act in dynamic environments. I am particularly interested in computer vision and machine perception, reinforcement learning, and embodied AI. More broadly, I am drawn to applied AI that connects research with real-world applications, and I look forward to exploring how these ideas can extend into autonomous and embodied systems. At DTU, my coursework currently centers on computer vision, machine perception, and deep learning.</p>
+<p class="focus-copy">My background in software engineering and applied AI is expanding toward autonomous systems that can perceive, decide, and act in dynamic environments. I am particularly interested in the evaluation of AI systems and in local AI, where models run on privately controlled hardware. I also remain interested in computer vision and machine perception, reinforcement learning, and embodied AI. More broadly, I am drawn to applied AI that connects research with real-world applications, and I look forward to exploring how these ideas can extend into autonomous and embodied systems. At DTU, my coursework currently centers on computer vision, machine perception, and deep learning.</p>
 
 ## Publications
 
